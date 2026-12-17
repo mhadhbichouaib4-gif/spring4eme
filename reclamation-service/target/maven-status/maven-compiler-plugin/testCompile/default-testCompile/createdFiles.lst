@@ -1,0 +1,3 @@
+com\esprit\reclamation\service\ReclamationServiceTest.class
+com\esprit\reclamation\controller\ReclamationControllerTest.class
+com\esprit\reclamation\repository\ReclamationRepositoryTest.class
